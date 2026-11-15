@@ -177,6 +177,6 @@ Every member ran and documented 10 hyperparameter experiments. See `Task allocat
 
 ## 6. Gameplay Demonstration
 
-**[Watch the trained agent play Pong](https://canva.link/31uhncyxx13hxgr)**
+**[Watch the trained agent play Pong](https://canva.link/ib03xl5c8eq26bj)**
 
 The video shows `play.py` running the final `dqn_model.pth` with greedy actions.

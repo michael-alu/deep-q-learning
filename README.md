@@ -18,6 +18,8 @@ In Pong, the agent controls the right paddle and plays against the built-in comp
 
 **Result:** our final agent won 16 of its last 20 training games, with an average score of +2.6 over its last 10.
 
+**Demo video:** [watch the trained agent play Pong](https://canva.link/ib03xl5c8eq26bj)
+
 ## 2. DQN Architecture
 
 ### Preprocessing
